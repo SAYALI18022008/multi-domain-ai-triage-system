@@ -1,0 +1,22 @@
+[
+  {
+    "ticketId": 1908,
+    "timestamp": "11/5/2026, 8:30:56 am",
+    "user": "kapatesayali7@gmail.com",
+    "platform": "HackerRank",
+    "issue": "I am not able to login in my account",
+    "category": "Login Issue",
+    "status": "Resolved",
+    "resolvedBy": "AI"
+  },
+  {
+    "ticketId": 8921,
+    "timestamp": "11/5/2026, 8:36:06 am",
+    "user": "kapatesayali7@gmail.com",
+    "platform": "Visa",
+    "issue": "My account is balance get reduce automatically",
+    "category": "Unknown Issue",
+    "status": "Escalated",
+    "resolvedBy": "Customer Care"
+  }
+]
